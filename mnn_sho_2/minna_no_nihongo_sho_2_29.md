@@ -72,8 +72,8 @@ order: 29
 |------------|---------|----------|
 | 開きます | あきます | open |
 | ドアが開きます | ドアがあきます | a door opens |
-| 閉まりる | しまります | close, shut |
-| ドアが閉まる | ドアがしまります | a door closes, shuts |
+| 閉まります | しまります | close, shut |
+| ドアが閉まります | ドアがしまります | a door closes, shuts |
 | つきます | つきます | come on |
 | 電気がつきます | でんきがつきます | a light comes on |
 | 消えます | きえます | go off, disappear |

@@ -7,7 +7,7 @@ order: 32
 
 ## Grammar
 
-1. **Use case:** Give advice recommending or discouraging an action.
+1. **Use case:** Give advice recommending or discouraging an action.  
    **Pattern:** V（た形）ほうがいいです／V（ない形）ほうがいいです
    - Example:
      - 毎日運動したほうがいいです。
@@ -17,14 +17,14 @@ order: 32
      - おふろにはいらないほうがいいです。
      - You'd better not take a bath.
 
-2. **Use case:** State the speaker's inference based on some information, with reasonable confidence.
+2. **Use case:** State the speaker's inference based on some information, with reasonable confidence.  
    **Pattern:** 普通形＋でしょう
    - Example:
      - 明日は雨が降るでしょう。
      - あしたはあめがふるでしょう。
      - It will probably rain tomorrow.
 
-3. **Use case:** Express a guess with less than 50% certainty.
+3. **Use case:** Express a guess with less than 50% certainty.  
    **Pattern:** 普通形＋かもしれません
    - Example:
      - 午後も雪が降るかもしれません。
@@ -41,7 +41,7 @@ order: 32
      - もしかしたらおくれるかもしれません。
      - I might possibly be late.
 
-5. **Use case:** State a required amount (time, money, quantity) as a limit for something to happen.
+5. **Use case:** State a required amount (time, money, quantity) as a limit for something to happen.  
    **Pattern:** 数量＋で
    - Example:
      - 一時間で行けます。
@@ -54,10 +54,10 @@ order: 32
 |------------|---------|----------|
 | 運動します | うんどうします | take exercise |
 | 成功します | せいこうします | succeed |
-| 失敗する | しっぱいします | fail |
-| 試験に失敗する | しけんにしっぱいします | fail an examination |
-| 合格する | ごうかくします | pass |
-| 試験に合格する | しけんにごうがくします | pass an examination |
+| 失敗します | しっぱいします | fail |
+| 試験に失敗 | しけんにしっぱいします | fail an examination |
+| 合格します| ごうかくします | pass |
+| 試験に合格します | しけんにごうがくします | pass an examination |
 | 戻ります | もどります | return |
 | やみます | やみます | stop |
 | 雨がやみます | あめがやみます | stop raining |
