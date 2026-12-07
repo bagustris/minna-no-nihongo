@@ -9,14 +9,14 @@ order: 1
 
 1. Pattern N1は N2 です is used to state that N1 is N2.  
 Example:  
-私は学生です。
-わたしはがくせいです。
+私は学生です。  
+わたしはがくせいです。  
 I am a student.
 
 2. Negative form N1は N2 じゃありません is used to state that N1 is not N2.  
 Example:  
-彼は先生じゃありません。
-かれはせんせいじゃありません。
+彼は先生じゃありません。  
+かれはせんせいじゃありません。  
 He is not a teacher.
 
 3. Question pattern N1は N2 ですか is used to ask if N1 is N2.  
@@ -32,8 +32,8 @@ Example:
 He is also a student.  
 
 5. N1の N2 is used to connect two nouns.  
-Example: 
-バグスさんはインドネシアの人です。
+Example:   
+バグスさんはインドネシアの人です。  
 Mr. Bagus is an Indonesian (person).
 
 6. ~さん, ~ちゃん, ~くん are honorific suffixes added to names to show respect or familiarity.  

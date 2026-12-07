@@ -3,7 +3,7 @@ title: "Lesson 3"
 order: 3
 ---
 
-# ここは どこ ですか。
+# ここ, そこ、あそこ、こですか。
 
 ## Grammar  
 1. The word ここ (here), そこ (there), あそこ (over there), and どこ (where) are used to indicate locations based on proximity to the speaker and listener. The word こちら (this way), そちら (that way), あちら (that way over there), and どちら (which way) are the polite forms used in formal situations.
@@ -25,8 +25,8 @@ order: 3
 
    - どこ is used to ask about a location.  
      Example:  
-     ここはどこですか。  
-     Where is this place? 
+     A先生の部屋はどこですか。  
+     Where is A-sensei's room?
 
 2. Pattern N は N です is used to identify or describe a location or object. The first N indicates the subject, and the second N provides information about it.
 
