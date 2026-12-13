@@ -59,16 +59,16 @@ This is a Japanese car.
 これはわたしのほんです。  
 This is my book.  
 
-6. の　to substitute a noun when the noun is understood from the context.  
+6. **の** is to substitute a noun when the noun is understood from the context.  
 Example:  
 A: これはペンですか。  
 B: いいえ、そうではありません。あれのです。  
 A: Is this a pen?  
 B: No, it isn't. It's that one over there.
 
-7. Use お・ご to make nouns more polite.
+7. Use お・ご to make nouns more polite.  
 Example:  
-お名前は何ですか。  　
+お名前は何ですか。  
 What is your name?  
 
 8. The phrase そうですか is used to express "I see" or "Is that so?" in response to new information.

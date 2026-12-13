@@ -35,26 +35,26 @@ order: 4
    ８時に起きます。  
    I get up at 8 o'clock.  
 
-4. The pattern N1 から N2 まで is used to indicate the starting point (N1) and the ending point (N2) of a time period or location.
+4. The pattern **N1 から N2 まで** is used to indicate the starting point (N1) and the ending point (N2) of a time period or location.
 
    Example:  
    ９時から５時まで働きます。  
    I work from 9 o'clock to 5 o'clock.  
 
-5. The particle と (to) is used to connect nouns, similar to the English word "and."
+5. The particle **と** is used to connect nouns, similar to the English word "and."
 
    Example:  
    月曜日と水曜日に勉強します。  
    I study on Mondays and Wednesdays.  
 
-6. The particle 〜ね is used at the end of a sentence to seek confirmation or agreement from the listener, similar to "isn't it?" or "right?" in English.
+6. The particle **〜ね** is used at the end of a sentence to seek confirmation or agreement from the listener, similar to "isn't it?" or "right?" in English.
 
    Example:  
    今日は暑いですね。  
    It's hot today, isn't it?
 
 
-## Grammar
+
 
 ## Vocabulary
 
