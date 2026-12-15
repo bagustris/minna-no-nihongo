@@ -1,4 +1,4 @@
-# Lesson 50
+## Lesson 50
 
 ## 謙譲語 / けんじょうご (Humble Expressions)
 

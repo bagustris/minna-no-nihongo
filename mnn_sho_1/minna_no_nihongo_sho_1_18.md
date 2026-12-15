@@ -3,7 +3,7 @@ title: "Lesson 18"
 order: 18
 ---
 
-# ない-form: Prohibition and Obligation
+## ない-form: Prohibition and Obligation
 
 ## Grammar
 

@@ -3,7 +3,7 @@ title: "Lesson 6"
 order: 6
 ---
 
-# 〜をします
+## 〜をします
 
 ## Grammar
 

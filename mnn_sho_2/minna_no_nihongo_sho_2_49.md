@@ -1,6 +1,6 @@
-# Lesson 49
+## Lesson 49
 
-# Key Concept: 尊敬語 (そんけいご、Respectful Expressions)
+## 尊敬語 (そんけいご、Respectful Expressions)
 
 ## Grammar
 

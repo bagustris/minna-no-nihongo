@@ -3,7 +3,7 @@ title: "Lesson 21"
 order: 21
 ---
 
-# と思います／と言います
+## と思います／と言います
 
 ## Grammar
 

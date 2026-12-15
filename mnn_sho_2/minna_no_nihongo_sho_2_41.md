@@ -3,7 +3,7 @@ title: "Lesson 41"
 order: 41
 ---
 
-# いだきます、くださいます、やります
+## いだきます、くださいます、やります
 
 ## Grammar key points  
 
@@ -21,17 +21,16 @@ order: 41
      The company president gave me a present [to me].  
    
    - やります is used to indicate giving something to someone of lower status, such as children, pets, or plants.  
-     Pattern: N1 (person of lower status) に N2 (thing) を やります
+     Pattern: N1 (person of lower status) に N2 (thing) を やります  
      Example:  
      子どもにおもちゃをやります。  
      I give a toy to my child.
 
-2. Giving and receiving actions can also be expressed using verbs like あげます (to give), くれます (to give), and もらいます (to receive) without the humble or respectful forms, depending on the social context.
-
-    - Pattern: V て-form + やります / もらいます / くれます 
-    Example:
-    母は私に本を買ってくれました。
-    My mother bought me a book.
+2. Giving and receiving actions can also be expressed using verbs like あげます (to give), くれます (to give), and もらいます (to receive) without the humble or respectful forms, depending on the social context.  
+Pattern: V て-form + やります / もらいます / くれます   
+Example:
+母は私に本を買ってくれました。
+My mother bought me a book.
 
 3. Polite expression of requests.  
 Pattern: V て-form + くださいませんか / いただけませんか

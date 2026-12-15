@@ -3,7 +3,7 @@ title: "Lesson 25"
 order: 25
 ---
 
-# 〜たら／〜ても (Conditionals)
+## 〜たら／〜ても (Conditionals)
 
 ## Grammar
 

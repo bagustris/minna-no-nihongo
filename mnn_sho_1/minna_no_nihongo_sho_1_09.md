@@ -3,7 +3,7 @@ title: "Lesson 9"
 order: 9
 ---
 
-# が (object marker with わかります／あります／すき／じょうず) and 〜から
+## が (object marker with わかります／あります／すき／じょうず) and 〜から
 
 ## Grammar
 

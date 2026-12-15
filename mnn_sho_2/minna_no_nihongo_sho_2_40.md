@@ -3,9 +3,9 @@ title: "Lesson 40"
 order: 40
 ---
 
-# 疑問視: 〜か、かどうか、でしょうか
+## 疑問視: 〜か、かどうか、でしょうか
 
-## Grammar key points  
+## Grammar  
 This lesson focuses on expressing questions and uncertainty in Japanese (疑問視/ぎもんし) using various grammatical structures. 
 
 １． 〜か to express a question with an interrogative as a component of a sentence.  
@@ -69,10 +69,10 @@ This lesson focuses on expressing questions and uncertainty in Japanese (疑問�
 
    Example:  
    1. 荷物の重さはどれくらいですか？  
-   　　にもつ　の　おもさ　は　どれくらい　ですか？  
+      にもつ　の　おもさ　は　どれくらい　ですか？  
       How heavy is your luggage?  
    2. このテーブルの高さは１メートルです。  
-   　　This table is 1 meters long.
+      This table is 1 meters long.
 
 ## Vocabulary
 

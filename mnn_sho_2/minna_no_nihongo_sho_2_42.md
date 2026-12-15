@@ -3,11 +3,11 @@ title: "Lesson 42"
 order: 42
 ---
 
-# ために、のに、に
+## ために、のに、に
 
 ## Grammar
 
-1. **Use case:** State the purpose of an action or of a whole effort ("in order to", "for the sake of").
+1. **Use case:** State the purpose of an action or of a whole effort ("in order to", "for the sake of").  
    **Pattern:** V（辞書形）ために／N の ために
    - Example:
      - 勉強するために図書館へ行きます。
@@ -17,7 +17,7 @@ order: 42
      - こどもたちのためにはたらきます。
      - I work for the sake of my children.
 
-2. **Use case:** State the purpose for which a tool or thing is used, with certain verbs/adjectives like 使います、必要です、いいです、役に立ちます、かかります.
+2. **Use case:** State the purpose for which a tool or thing is used, with certain verbs/adjectives like 使います、必要です、いいです、役に立ちます、かかります.  
    **Pattern:** V（辞書形）のに／N に
    - Example:
      - 早く起きるのに目覚まし時計を使います。
@@ -30,28 +30,28 @@ order: 42
      - このはさみははなをきるのにつかいます。
      - These scissors are used for cutting flowers.
 
-3. **Use case:** Express going/coming/returning somewhere in order to do something (purpose of movement).
+3. **Use case:** Express going/coming/returning somewhere in order to do something (purpose of movement).  
    **Pattern:** N（場所）へ N／V（ます形の語幹）に 行きます／来ます／帰ります
    - Example:
      - わたしは日本へ日本語を勉強しに行きたいです。
      - わたしはにほんへにほんごをべんきょうしにいきたいです。
      - I want to go to Japan to study Japanese.
 
-4. **Use case:** Express a purpose or intention that requires the negative volitional-style pattern (to avoid an undesired outcome).
+4. **Use case:** Express a purpose or intention that requires the negative volitional-style pattern (to avoid an undesired outcome).  
    **Pattern:** V（辞書形／ない形）ように、〜
    - Example:
      - 風邪をひかないように、セーターを着ます。
      - かぜをひかないように、セーターをきます。
      - I wear a sweater so I won't catch a cold.
 
-5. **Use case:** Mark a minimum amount or extent, often paired with だけ／くらい・ぐらい／でも.
+5. **Use case:** Mark a minimum amount or extent, often paired with だけ／くらい・ぐらい／でも.  
    **Pattern:** 数量＋は
    - Example:
      - 一日一回は運動します。
      - いちにちいっかいはうんどうします。
      - I exercise at least once a day.
 
-6. **Use case:** Emphasize that an amount is large compared to what is normal or expected.
+6. **Use case:** Emphasize that an amount is large compared to what is normal or expected.  
    **Pattern:** 数量＋も
    - Example:
      - 一日三回も運動します。

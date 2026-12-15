@@ -3,7 +3,7 @@ title: "Lesson 16"
 order: 16
 ---
 
-# Connecting Sentences with the て-form
+## Connecting Sentences with the て-form
 
 ## Grammar
 

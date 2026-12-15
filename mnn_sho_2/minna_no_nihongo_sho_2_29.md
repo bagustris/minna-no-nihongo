@@ -3,7 +3,7 @@ title: "Lesson 29"
 order: 29
 ---
 
-# ~ています、〜てしまいました　(Continuous Action, Completion)  
+## ~ています、〜てしまいました　(Continuous Action, Completion)  
 
 ## Grammar
 

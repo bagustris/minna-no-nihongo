@@ -3,7 +3,7 @@ title: "Lesson 4"
 order: 4
 ---
 
-# 今 - 時 -分 です
+## 今 - 時 -分 です
 
 ## Grammar  
 1. The words 今 (いま, now), 時 (じ, o'clock), and 分 (ふん/ぷん, minute) are used to tell time in Japanese.

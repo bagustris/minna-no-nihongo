@@ -1,6 +1,6 @@
-# Lesson 47
+## Lesson 47
 
-# ～そうです (Hearsay)
+## ～そうです (Hearsay)
 
 ## Grammar
 

@@ -3,7 +3,7 @@ title: "Lesson 24"
 order: 24
 ---
 
-# あげます／もらいます／くれます (Giving and Receiving Favors)
+## あげます／もらいます／くれます (Giving and Receiving Favors)
 
 ## Grammar
 

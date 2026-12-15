@@ -3,7 +3,7 @@ title: "Lesson 17"
 order: 17
 ---
 
-# Dictionary Form and ことができます
+## Dictionary Form and ことができます
 
 ## Grammar
 

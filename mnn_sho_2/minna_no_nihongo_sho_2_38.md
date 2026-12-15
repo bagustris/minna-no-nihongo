@@ -3,8 +3,8 @@ title: "Lesson 38"
 order: 38
 ---
 
-# Lesson 38
-### Key concept: 使役 (causative voice)
+## Lesson 38
+## 使役 (causative voice)
 
 ## Grammar
 1. How to form the causative voice:  

@@ -3,7 +3,7 @@ title: "Lesson 28"
 order: 28
 ---
 
-# ながら／し (Simultaneous Actions and Reasons)
+## ながら／し (Simultaneous Actions and Reasons)
 
 ## Grammar
 

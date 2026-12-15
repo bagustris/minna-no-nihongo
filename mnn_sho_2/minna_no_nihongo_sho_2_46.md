@@ -3,7 +3,7 @@ title: "Lesson 46"
 order: 46
 ---
 
-# 〜ところです、　〜ばかり、　〜はずです。
+## 〜ところです、　〜ばかり、　〜はずです。
 
 ![tokoro](./figs/Gemini_bagus_46a.png)
 

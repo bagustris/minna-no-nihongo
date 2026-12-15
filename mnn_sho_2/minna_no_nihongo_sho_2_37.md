@@ -3,7 +3,7 @@ title: "Lesson 37"
 order: 37
 ---
 
-# 受身・うけみ (passive voice)　　
+## 受身・うけみ (passive voice)　　
 
 ## Grammar
 1. How to form the passive voice:  

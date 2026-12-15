@@ -3,7 +3,7 @@ title: "Lesson 7  "
 order: 7
 ---
 
-# Giving and Receiving 
+## Giving and Receiving 
 
 ## Grammar   
 

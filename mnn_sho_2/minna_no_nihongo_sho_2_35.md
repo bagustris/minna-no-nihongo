@@ -3,7 +3,7 @@ title: "Lesson 35"
 order: 35
 ---
 
-# 条件形/~ば、〜なら〜いいです (Conditional form)
+## 条件形/~ば、〜なら〜いいです (Conditional form)
 
 ## Grammar  
 

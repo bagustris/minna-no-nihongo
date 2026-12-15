@@ -3,7 +3,7 @@ title: "Lesson 36"
 order: 36
 ---
 
-# 〜ようになります、〜ようにしています、〜ようになりました、〜ようにしてください (to be able to)
+## 〜ようになります、〜ようにしています、〜ようになりました、〜ようにしてください (to be able to)
 
 ## Grammar
 1. V1 indicate a purpose/aim, while V2 indicates a volitional action to get closer to that objective.  

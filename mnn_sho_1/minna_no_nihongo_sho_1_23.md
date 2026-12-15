@@ -3,7 +3,7 @@ title: "Lesson 23"
 order: 23
 ---
 
-# とき／と (Time and Inevitable Result)
+## とき／と (Time and Inevitable Result)
 
 ## Grammar
 

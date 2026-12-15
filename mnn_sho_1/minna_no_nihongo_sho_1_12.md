@@ -3,7 +3,7 @@ title: "Lesson 12"
 order: 12
 ---
 
-# Adjective Comparisons
+## Adjective Comparisons
 
 ## Grammar
 

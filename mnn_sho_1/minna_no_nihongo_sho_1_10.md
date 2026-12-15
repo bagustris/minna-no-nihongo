@@ -3,7 +3,7 @@ title: "Lesson 10"
 order: 10
 ---
 
-# あります／います and Location Nouns
+## あります／います and Location Nouns
 
 ## Grammar
 

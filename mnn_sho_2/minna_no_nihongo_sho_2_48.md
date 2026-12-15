@@ -1,6 +1,6 @@
-# Lesson 48
+## Lesson 48
 
-# 使役形 / しえきけい (Causative Form)
+## 使役形 / しえきけい (Causative Form)
 
 ## Grammar
 
