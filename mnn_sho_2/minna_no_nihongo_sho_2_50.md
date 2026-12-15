@@ -1,6 +1,6 @@
 # Lesson 50
 
-## Key Concept: 謙譲語 (けんじょうご, Humble Expressions)
+## 謙譲語 / けんじょうご (Humble Expressions)
 
 ## Grammar
 

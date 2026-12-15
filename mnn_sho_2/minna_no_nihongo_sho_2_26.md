@@ -3,7 +3,7 @@ title: "Lesson 26"
 order: 26
 ---
 
-# 〜んです (Explanation)
+# 〜んです、〜いただけませんか、〜らいいですか (Explanatory Tone, Polite Requests, Asking for Advice)
 
 ## Grammar
 

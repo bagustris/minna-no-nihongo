@@ -3,7 +3,7 @@ title: "Lesson 33"
 order: 33
 ---
 
-# Key concept: 命令 (めいれい command)
+# 命令形、禁止形、〜と読みます/〜と書いてあります、〜という意味です、〜と言っていました、〜と伝えていただけませんか (Imperative Form, Prohibition, Asking for Reading/Writing, Meaning, Indirect Speech, Polite Message Relay)
 
 ## Grammar
 

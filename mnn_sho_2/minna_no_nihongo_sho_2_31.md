@@ -3,7 +3,7 @@ title: "Lesson 31"
 order: 31
 ---
 
-# 意向形 (Volitional Form) and Plans
+# 意向形、〜思っています、〜つもりです、〜予定です、まだ〜ていません (Volitional Form, Intention, Plan, Not Yet Completed) 
 
 ## Grammar
 

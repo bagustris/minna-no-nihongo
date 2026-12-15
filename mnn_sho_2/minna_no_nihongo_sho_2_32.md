@@ -3,7 +3,7 @@ title: "Lesson 32"
 order: 32
 ---
 
-# Advice and Conjecture (でしょう／かもしれません)
+# 〜ほうがいいです、〜でしょう、〜かもしれません
 
 ## Grammar
 

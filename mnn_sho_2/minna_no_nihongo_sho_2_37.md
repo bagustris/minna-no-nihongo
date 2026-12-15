@@ -3,8 +3,7 @@ title: "Lesson 37"
 order: 37
 ---
 
-# Lesson 37
-### Key concept: 受身 (passive voice)
+# 受身・うけみ (passive voice)　　
 
 ## Grammar
 1. How to form the passive voice:  

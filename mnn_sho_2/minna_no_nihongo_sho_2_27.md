@@ -3,7 +3,7 @@ title: "Lesson 27"
 order: 27
 ---
 
-# Potential Form (Ability)
+# 可能形、〜できました、〜しか〜ません (Potential Form, Completion, Only)　　
 
 ## Grammar
 

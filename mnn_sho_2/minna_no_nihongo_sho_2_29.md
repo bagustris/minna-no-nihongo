@@ -3,7 +3,7 @@ title: "Lesson 29"
 order: 29
 ---
 
-# ~ています (Resultant State)
+# ~ています、〜てしまいました　(Continuous Action, Completion)  
 
 ## Grammar
 

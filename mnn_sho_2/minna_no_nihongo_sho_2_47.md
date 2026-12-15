@@ -1,6 +1,6 @@
 # Lesson 47
 
-# Key concept: ～そうです (Hearsay)
+# ～そうです (Hearsay)
 
 ## Grammar
 

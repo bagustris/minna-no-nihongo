@@ -1,6 +1,6 @@
 # Lesson 48
 
-# Key concept: 使役形 (しえきけい、Causative Form)
+# 使役形 / しえきけい (Causative Form)
 
 ## Grammar
 

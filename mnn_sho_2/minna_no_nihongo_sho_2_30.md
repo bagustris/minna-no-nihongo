@@ -3,7 +3,7 @@ title: "Lesson 30"
 order: 30
 ---
 
-# てあります／ておきます (Prepared States)
+# 〜てあります、〜ておきます (Prepared States)
 
 ## Grammar
 

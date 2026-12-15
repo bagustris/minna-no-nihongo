@@ -3,7 +3,7 @@ title: "Lesson 34"
 order: 34
 ---
 
-# Key concept: とおり／あとで／て・ないで (Manner and Sequence)
+# 〜とおりに、〜あとでて、〜ないで (Manner and Sequence)
 
 ## Grammar
 

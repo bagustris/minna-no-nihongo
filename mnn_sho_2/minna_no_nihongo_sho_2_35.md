@@ -3,8 +3,7 @@ title: "Lesson 35"
 order: 35
 ---
 
-# Lesson 35  
-### Key concept: 条件形　（じょうけんけい　conditional form)
+# 条件形/~ば、〜なら〜いいです (Conditional form)
 
 ## Grammar  
 
