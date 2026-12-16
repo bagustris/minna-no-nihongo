@@ -13,8 +13,8 @@ order: 37
     Group 2: る → ら + れる (れます) 
     Example:  
     たべる→たべられる  
-    Group 3: する → される/されます, 来る → 来られる/来られます  　
-    Example:　　
+    Group 3: する → される/されます, 来る → 来られる/来られます  
+    Example:  
     尊敬する → 尊敬される
 
 2. Person 1 state that person 2's action is directed to her/him.  
