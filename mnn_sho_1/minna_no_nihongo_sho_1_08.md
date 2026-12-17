@@ -84,7 +84,7 @@ order: 8
 | 古い | ふるい | old (not of age) |
 | いい | いい | good |
 | 悪い | わるい | bad |
-| 厚い | あつい | hot |
+| 暑い | あつい | hot |
 | 熱い | あつい | hot |
 | 寒い | さむい | cold (referring to temperature) |
 | 冷たい | つめたい | cold (referring to touch, as a drink) |
@@ -111,7 +111,7 @@ order: 8
 | 勉強 | べんきょう | study |
 | 生活 | せいかつ | life |
 | 仕事 | しごと | work, business |
-| 仕事をおしさす | しごとをします | do one's job, work |
+| 仕事をします | しごとをします | do one's job, work |
 | どう | どう | how |
 | どんな～ | どんな～ | what kind of ~ |
 | どれ | どれ | which one (of three or more) |

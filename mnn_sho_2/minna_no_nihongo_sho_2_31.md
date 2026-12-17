@@ -9,6 +9,14 @@ order: 31
 
 1. **Use case:** Introduce the volitional (let's/I will) form, expressing the speaker's intention (Group 1: u→o column+う; Group 2: ます→よう; Group 3: irregular).  
    **Pattern:** V（意向形）
+   - How to make the volitional form (groups: see [Lesson 14](../mnn_sho_1/minna_no_nihongo_sho_1_14.md)):
+
+     | Group | Rule | Examples |
+     |---|---|---|
+     | 1 | change the last い-column sound of the ます-stem to the お-column sound of the same row, add う | かきます → かこう, のみます → のもう, かいます → かおう, はなします → はなそう, まちます → まとう, かえります → かえろう |
+     | 2 | drop ます, add よう | たべます → たべよう, みます → みよう |
+     | 3 | irregular | します → しよう, きます → こよう |
+
    - Example:
      - 書きます → 書こう
      - かきます → かこう
@@ -47,49 +55,49 @@ order: 31
 
 ## Vocabulary
 
-| Kanji/Kana | Reading | Meaning |
-|------------|---------|----------|
-| 始まります | はじまります | begin, starts |
-| 式が始まります | しきがはじまります | a ceremony begin, starts |
-| 続けます | つづけます | continue |
-| 見つけます | みつけます | find |
-| 受けます | うけます | take an examination |
-| 試験を受けます | しけんをうけます | take an examination |
-| 入学します | にゅうがくします | enter  (a university) |
-| 卒業します | そつぎょうします | graduate (from an university) |
-| 出席します | しゅっせきします | attend |
-| 休憩します | きゅうけいします | take a break, take a rest |
-| 連休 | れんきゅう | consecutive holidays |
-| 作文 | さくぶん | essay, composition |
-| 展覧会 | てんらんかい | exhibition |
-| 結婚式 | けっこんしき | wedding ceremony |
-| を葬式 | をそうしき | funeral |
-| 式 | しき | ceremony |
-| 本社 | ほんしゃ | head office |
-| 支店 | してん | branch office |
-| 教会 | きょうかい | church |
-| 大学院 | だいがくいん | graduate school |
-| 動物園 | どうぶつえん | zoo |
-| 温泉 | おんせん | hot spring, spa |
-| お客さん | おきゃくさん | visitor, guest, customer, client |
-| 誰か | だれか | somebody |
-| ～の方 | ～のほう | place toward ~, direction of ~ |
-| ずっと | ずっと | all the time |
-| 残ります | のこります | remain, be left |
-| 月に | つきに | per month |
-| 普通の | ふつうの | ordinary, common, usual |
-| インターネット | インターネット | Internet |
-| 村 | むら | village |
-| 映画館 | えいがかん | movie theater |
-| 嫌 | いや | disagreeable, hateful |
-| 空 | そら | sky |
-| 閉じます | とじます | close |
-| 都会 | とかい | city |
-| 子どもたち | こどもたち | children |
-| 自由に | じゆうに | freely |
-| 世界中 | せかいじゅう | all over the world |
-| 集まります | あつまります | gather |
-| 美しい | うつくしい | beautiful |
-| 自然 | しぜん | nature |
-| すばらしさ | すばらしさ | goodness, virtue |
-| 気がつきます | きがきます | notice, become aware of |
+| Kanji/Kana | Reading | Meaning | Group |
+|------------|---------|----------|-------|
+| 始まります | はじまります | begin, start | I |
+| 式が始まります | しきがはじまります | a ceremony begins, starts | I |
+| 続けます | つづけます | continue | II |
+| 見つけます | みつけます | find | II |
+| 受けます | うけます | take an examination | II |
+| 試験を受けます | しけんをうけます | take an examination | II |
+| 入学します | にゅうがくします | enter (a university) | III |
+| 卒業します | そつぎょうします | graduate (from a university) | III |
+| 出席します | しゅっせきします | attend | III |
+| 休憩します | きゅうけいします | take a break, take a rest | III |
+| 連休 | れんきゅう | consecutive holidays |  |
+| 作文 | さくぶん | essay, composition |  |
+| 展覧会 | てんらんかい | exhibition |  |
+| 結婚式 | けっこんしき | wedding ceremony |  |
+| お葬式 | おそうしき | funeral |  |
+| 式 | しき | ceremony |  |
+| 本社 | ほんしゃ | head office |  |
+| 支店 | してん | branch office |  |
+| 教会 | きょうかい | church |  |
+| 大学院 | だいがくいん | graduate school |  |
+| 動物園 | どうぶつえん | zoo |  |
+| 温泉 | おんせん | hot spring, spa |  |
+| お客さん | おきゃくさん | visitor, guest, customer, client |  |
+| 誰か | だれか | somebody |  |
+| ～の方 | ～のほう | place toward ~, direction of ~ |  |
+| ずっと | ずっと | all the time |  |
+| 残ります | のこります | remain, be left | I |
+| 月に | つきに | per month |  |
+| 普通の | ふつうの | ordinary, common, usual |  |
+| インターネット | インターネット | Internet |  |
+| 村 | むら | village |  |
+| 映画館 | えいがかん | movie theater |  |
+| 嫌 | いや | disagreeable, hateful |  |
+| 空 | そら | sky |  |
+| 閉じます | とじます | close | II |
+| 都会 | とかい | city |  |
+| 子どもたち | こどもたち | children |  |
+| 自由に | じゆうに | freely |  |
+| 世界中 | せかいじゅう | all over the world |  |
+| 集まります | あつまります | gather | I |
+| 美しい | うつくしい | beautiful |  |
+| 自然 | しぜん | nature |  |
+| すばらしさ | すばらしさ | wonderfulness |  |
+| 気がつきます | きがつきます | notice, become aware of | I |

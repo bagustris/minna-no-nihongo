@@ -113,7 +113,7 @@ order: 4
 | お願いします | おねがいします | Please. (lit. ask for a favor) |
 | かしこまりました | かしこまりました | Certainly (sir, madam) |
 | お問い合わせの番号 | おといあわせのばんごう | the number being inquired about |
-| どうもありがとうごさいした | どうもありがとうごさいした | Thank you very much |
+| どうもありがとうございました | どうもありがとうございました | Thank you very much |
 | ニューヨーク | ニューヨーク | New York |
 | ペキン | ペキン | Beijing |
 | ロンドン | ロンドン | London |

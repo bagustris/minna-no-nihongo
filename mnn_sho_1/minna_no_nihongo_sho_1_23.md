@@ -40,40 +40,40 @@ order: 23
 
 ## Vocabulary
 
-| Kanji/Kana | Reading | Meaning |
-|------------|---------|----------|
-| 聞きます | ききます | ask |
-| 先生に聞きます | せんせいにききます | ask the teacher |
-| 回します | まわします | turn |
-| 引きます | ひきます | pull |
-| 変えます | かえます | change |
-| 触ります | さわります | touch |
-| ドアに触ります | ドアにさわります | touch a door |
-| 出ます | でます | come out |
-| お釣りが出ます | おつりがでます | change comes out |
-| 動きます | うごきます | move, work |
-| 歩きます | あるきます | walk |
-| 道を歩きます | みちをあるきます | walk along a road |
-| 渡ります | わたります | cross |
-| 橋を渡ります | はしをわたります | cross a bridge |
-| 気をつけます | きをつけます | pay attention, take care |
-| 車に気をつけます | くるまにきをつけます | pay attention to cars |
-| 引っ越しします | ひっこしします | move (house) |
-| 電気屋 | でんきや | electrician |
-| ～屋 | ～や | person of ~ shop |
-| サイズ | サイズ | size |
-| 音 | おと | sound |
-| 機械 | きかい | machine |
-| つまみ | つまみ | knob |
-| 故障 | こしょう | breakdown |
-| 故障します | こしょうします | break down |
-| 道 | みち | road, way |
-| 交差点 | こうさてん | crossroad |
-| 信号 | しんごう | traffic light |
-| 角 | かど | corner |
-| 橋 | はし | bridge |
-| 駐車場 | ちゅうしゃじょう | parking lot, car park |
-| ー目 | ーめ | the -th (indicating order) |
-| 正月 | しょうがつ | New Year's Day |
-| 建物 | たてもの | building |
-| 外国人登録証 | がいこくじんとうろくしょう | alien registration card |
+| Kanji/Kana | Reading | Meaning | Group |
+|------------|---------|----------|-------|
+| 聞きます | ききます | ask | I |
+| 先生に聞きます | せんせいにききます | ask the teacher | I |
+| 回します | まわします | turn | I |
+| 引きます | ひきます | pull | I |
+| 変えます | かえます | change | II |
+| 触ります | さわります | touch | I |
+| ドアに触ります | ドアにさわります | touch a door | I |
+| 出ます | でます | come out | II |
+| お釣りが出ます | おつりがでます | change comes out | II |
+| 動きます | うごきます | move, work | I |
+| 歩きます | あるきます | walk | I |
+| 道を歩きます | みちをあるきます | walk along a road | I |
+| 渡ります | わたります | cross | I |
+| 橋を渡ります | はしをわたります | cross a bridge | I |
+| 気をつけます | きをつけます | pay attention, take care | II |
+| 車に気をつけます | くるまにきをつけます | pay attention to cars | II |
+| 引っ越しします | ひっこしします | move (house) | III |
+| 電気屋 | でんきや | electrician |  |
+| ～屋 | ～や | person of ~ shop |  |
+| サイズ | サイズ | size |  |
+| 音 | おと | sound |  |
+| 機械 | きかい | machine |  |
+| つまみ | つまみ | knob |  |
+| 故障 | こしょう | breakdown |  |
+| 故障します | こしょうします | break down | III |
+| 道 | みち | road, way |  |
+| 交差点 | こうさてん | crossroad |  |
+| 信号 | しんごう | traffic light |  |
+| 角 | かど | corner |  |
+| 橋 | はし | bridge |  |
+| 駐車場 | ちゅうしゃじょう | parking lot, car park |  |
+| ー目 | ーめ | the -th (indicating order) |  |
+| 正月 | しょうがつ | New Year's Day |  |
+| 建物 | たてもの | building |  |
+| 外国人登録証 | がいこくじんとうろくしょう | alien registration card |  |

@@ -46,29 +46,29 @@ order: 22
 
 ## Vocabulary
 
-| Kanji/Kana | Reading | Meaning |
-|------------|---------|----------|
-| 着ます | きます | put on (a shirt, etc.) |
-| シャツを着ます | シャツをきます | put on a shirt |
-| はきます | はきます | put on (shoes, trousers, etc.) |
-| 靴をはきます | くつをはきます | put on shoes |
-| かぶります | かぶります | put on (a hat, etc) |
-| 帽子をかぶります | ぼうしをかぶります | put on a hat |
-| 眼鏡をかけます | めがねをかけます | put on glasses |
-| 生まれます | うまれます | be born |
-| コート | コート | coat |
-| スーツ | スーツ | suit |
-| セーター | セーター | sweater |
-| 帽子 | ぼうし | hat, cap |
-| 眼鏡 | めがね | glasses |
-| よく | よく | often |
-| おめでとうございます | おめでとうございます | Congratulations (used on birthdays, at weddings, New Year's Day, etc.) |
-| こちら | こちら | this (polite equivalent of kore) |
-| 家賃 | やちん | house rent |
-| うーん | うーん | Let me see |
-| ダイニングキチン | ダイニングキチン | kitchen with a dining area |
-| 和室 | わしつ | Japanese-style room |
-| 押し入れ | おしいれ | Japanese-style closet |
-| 布団 | ふとん | Japanese-style mattress and quilt |
-| アパート | アパート | apartment |
-| パリ | パリ | Paris |
+| Kanji/Kana | Reading | Meaning | Group |
+|------------|---------|----------|-------|
+| 着ます | きます | put on (a shirt, etc.) | II |
+| シャツを着ます | シャツをきます | put on a shirt | II |
+| はきます | はきます | put on (shoes, trousers, etc.) | I |
+| 靴をはきます | くつをはきます | put on shoes | I |
+| かぶります | かぶります | put on (a hat, etc) | I |
+| 帽子をかぶります | ぼうしをかぶります | put on a hat | I |
+| 眼鏡をかけます | めがねをかけます | put on glasses | II |
+| 生まれます | うまれます | be born | II |
+| コート | コート | coat |  |
+| スーツ | スーツ | suit |  |
+| セーター | セーター | sweater |  |
+| 帽子 | ぼうし | hat, cap |  |
+| 眼鏡 | めがね | glasses |  |
+| よく | よく | often |  |
+| おめでとうございます | おめでとうございます | Congratulations (used on birthdays, at weddings, New Year's Day, etc.) |  |
+| こちら | こちら | this (polite equivalent of kore) |  |
+| 家賃 | やちん | house rent |  |
+| うーん | うーん | Let me see |  |
+| ダイニングキッチン | ダイニングキッチン | kitchen with a dining area |  |
+| 和室 | わしつ | Japanese-style room |  |
+| 押し入れ | おしいれ | Japanese-style closet |  |
+| 布団 | ふとん | Japanese-style mattress and quilt |  |
+| アパート | アパート | apartment |  |
+| パリ | パリ | Paris |  |

@@ -9,6 +9,18 @@ order: 19
 
 1. **Use case:** Introduce the た-form (plain past), formed the same way as the て-form but with た／だ instead of て／で.
    **Pattern:** V（た形）
+   - How to make the た-form: use the て-form rule (see [Lesson 14](minna_no_nihongo_sho_1_14.md)), with て → た and で → だ.
+
+     | Group | Rule | Examples |
+     |---|---|---|
+     | 1 | い, ち, り → った | かいます → かった, まちます → まった, かえります → かえった |
+     | 1 | み, び, に → んだ | のみます → のんだ, よびます → よんだ, しにます → しんだ |
+     | 1 | き → いた, ぎ → いだ | かきます → かいた, いそぎます → いそいだ |
+     | 1 | し → した | はなします → はなした, けします → けした |
+     | 1 | (exception) | いきます → いった |
+     | 2 | drop ます, add た | たべます → たべた, みます → みた |
+     | 3 | irregular | します → した, きます → きた |
+
    - Example:
      - 書きます → 書いた
      - かきます → かいた
@@ -47,41 +59,41 @@ order: 19
 
 ## Vocabulary
 
-| Kanji/Kana | Reading | Meaning |
-|------------|---------|----------|
-| 登ります | のぼります | climb |
-| 山に登ります | やまにのぼります | climb a mountain |
-| 泊まります | とまります | stay |
-| ホテルに泊まります | ホテルにとまります | stay at a hotel |
-| 掃除します | そうじします | clean (a room) |
-| 洗濯します | せんたくします | wash (clothes) |
-| 練習します | れんしゅうします | practice |
-| なります | なります | become |
-| 眠い | ねむい | sleepy |
-| 強い | つよい | strong |
-| 弱い | よわい | weak |
-| 調子がいい | ちょうしがいい | be in good condition |
-| 調子が悪い | ちょうしがわるい | be in bad condition |
-| 調子 | ちょうし | condition |
-| ゴルフ | ゴルフ | golf |
-| ゴルフをします | ゴルフをします | play golf |
-| 相撲 | すもう | sumo wrestling |
-| パチンコ | パチンコ | pinball game |
-| パチンコをします | パチンコをします | play pachinko |
-| お茶 | おちゃ | tea ceremony |
-| 日 | ひ | day, date |
-| 一度 | いちど | once |
-| 一度も | いちども | not once, never (used with negatives) |
-| だんだん | だんだん | gradually |
-| もうすぐ | もうすぐ | soon |
-| おかげさまで | おかげさまで | Thank you (used when expressing gratitude for help received) |
-| 乾杯 | かんぱい | Bottoms up!, Cheers! |
-| 実は | じつは | actually, to tell the truth |
-| ダイエット | ダイエット | diet |
-| ダイエットをします | ダイエットをします | go on a diet |
-| 何回も | なんかいも | many times |
-| しかし | しかし | but, however |
-| 無理 | むり | excessive, impossible |
-| 体にいい | からだにいい | good for one's health |
-| ケーキ | ケーキ | cake |
-| 葛飾北斎 | かつしかほくさい | (Katsushika Hokusai) famous Edo period wood block artist and painter (1760-1849) |
+| Kanji/Kana | Reading | Meaning | Group |
+|------------|---------|----------|-------|
+| 登ります | のぼります | climb | I |
+| 山に登ります | やまにのぼります | climb a mountain | I |
+| 泊まります | とまります | stay | I |
+| ホテルに泊まります | ホテルにとまります | stay at a hotel | I |
+| 掃除します | そうじします | clean (a room) | III |
+| 洗濯します | せんたくします | wash (clothes) | III |
+| 練習します | れんしゅうします | practice | III |
+| なります | なります | become | I |
+| 眠い | ねむい | sleepy |  |
+| 強い | つよい | strong |  |
+| 弱い | よわい | weak |  |
+| 調子がいい | ちょうしがいい | be in good condition |  |
+| 調子が悪い | ちょうしがわるい | be in bad condition |  |
+| 調子 | ちょうし | condition |  |
+| ゴルフ | ゴルフ | golf |  |
+| ゴルフをします | ゴルフをします | play golf | III |
+| 相撲 | すもう | sumo wrestling |  |
+| パチンコ | パチンコ | pinball game |  |
+| パチンコをします | パチンコをします | play pachinko | III |
+| お茶 | おちゃ | tea ceremony |  |
+| 日 | ひ | day, date |  |
+| 一度 | いちど | once |  |
+| 一度も | いちども | not once, never (used with negatives) |  |
+| だんだん | だんだん | gradually |  |
+| もうすぐ | もうすぐ | soon |  |
+| おかげさまで | おかげさまで | Thank you (used when expressing gratitude for help received) |  |
+| 乾杯 | かんぱい | Bottoms up!, Cheers! |  |
+| 実は | じつは | actually, to tell the truth |  |
+| ダイエット | ダイエット | diet |  |
+| ダイエットをします | ダイエットをします | go on a diet | III |
+| 何回も | なんかいも | many times |  |
+| しかし | しかし | but, however |  |
+| 無理 | むり | excessive, impossible |  |
+| 体にいい | からだにいい | good for one's health |  |
+| ケーキ | ケーキ | cake |  |
+| 葛飾北斎 | かつしかほくさい | (Katsushika Hokusai) famous Edo period wood block artist and painter (1760-1849) |  |

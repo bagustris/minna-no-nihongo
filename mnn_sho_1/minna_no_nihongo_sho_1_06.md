@@ -71,7 +71,7 @@ order: 6
 | 写真を撮ります | しゃしんをとります | take a picture |
 | します | します | do |
 | 会います | あいます | meet |
-| 友達を会います | ともだちをあいます | meet a friend |
+| 友達に会います | ともだちにあいます | meet a friend |
 | ごはん | ごはん | a meal, cooked rice |
 | 朝ごはん | あさごはん | breakfast |
 | 昼ごはん | ひるごはん | lunch |
@@ -86,7 +86,7 @@ order: 6
 | お茶 | おちゃ | tea, green tea |
 | 紅茶 | こうちゃ | black tea |
 | 牛乳 | ぎゅうにゅう | milk |
-| ミリク | ミリク | milk |
+| ミルク | ミルク | milk |
 | ジュース | ジュース | juice |
 | ビール | ビール | beer |
 | 酒 | さけ | alcohol, Japanese rice wine |

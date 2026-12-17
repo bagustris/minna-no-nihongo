@@ -51,27 +51,27 @@ order: 24
 
 ## Vocabulary
 
-| Kanji/Kana | Reading | Meaning |
-|------------|---------|----------|
-| くれます | くれます | give(me) |
-| 連れて行きます | つれていきます | take (someone) |
-| 連れて来ます | つれてきます | bring (someone) |
-| 送ります | おくります | escort, go with |
-| 人を送ります | ひとをおくります | escort, go with someone |
-| 紹介します | しょうかいします | introduce |
-| 案内します | あんないします | show around, show the way |
-| 説明します | せつめいします | explain |
-| コーヒーをいれます | コーヒーをいれます | make coffee |
-| おじいさん | おじいさん | grandfather, old man |
-| おじいちゃん | おじいちゃん | grandfather, old man |
-| おばあさん | おばあさん | grandmother, old woman |
-| おばあちゃん | おばあちゃん | grandmother, old woman |
-| 準備 | じゅんび | preparation |
-| 準備します | じゅんびします | prepare |
-| 意味 | いみ | meaning |
-| お菓子 | おかし | sweets, snacks |
-| 全部 | ぜんぶ | all |
-| 自分で | じぶんで | by oneself |
-| ほかに | ほかに | besides |
-| ワゴン車 | ワゴンしゃ | station wagon |
-| 弁当 | べんとう | box lunch |
+| Kanji/Kana | Reading | Meaning | Group |
+|------------|---------|----------|-------|
+| くれます | くれます | give(me) | II |
+| 連れて行きます | つれていきます | take (someone) | I |
+| 連れて来ます | つれてきます | bring (someone) | III |
+| 送ります | おくります | escort, go with | I |
+| 人を送ります | ひとをおくります | escort, go with someone | I |
+| 紹介します | しょうかいします | introduce | III |
+| 案内します | あんないします | show around, show the way | III |
+| 説明します | せつめいします | explain | III |
+| コーヒーをいれます | コーヒーをいれます | make coffee | II |
+| おじいさん | おじいさん | grandfather, old man |  |
+| おじいちゃん | おじいちゃん | grandfather, old man |  |
+| おばあさん | おばあさん | grandmother, old woman |  |
+| おばあちゃん | おばあちゃん | grandmother, old woman |  |
+| 準備 | じゅんび | preparation |  |
+| 準備します | じゅんびします | prepare | III |
+| 意味 | いみ | meaning |  |
+| お菓子 | おかし | sweets, snacks |  |
+| 全部 | ぜんぶ | all |  |
+| 自分で | じぶんで | by oneself |  |
+| ほかに | ほかに | besides |  |
+| ワゴン車 | ワゴンしゃ | station wagon |  |
+| 弁当 | べんとう | box lunch |  |
