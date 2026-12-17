@@ -17,10 +17,10 @@ order: 14
      | 2 | Ichidan (一段) verbs | The stem ends in an え-column sound, or is a short い-column verb from the list below | たべます → たべる, みせます → みせる, みます → みる, おきます → おきる |
      | 3 | Irregular verbs | します, きます, and noun + します | します → する, きます → くる, べんきょうします → べんきょうする |
 
-   - Group 2 verbs with an い-column stem (memorize these):
-     見ます, 起きます, 借ります, 浴びます, 降ります (おります, get off; 降ります read ふります, rain, is Group 1), 着ます, います, できます, 足ります
+   - Group 2 verbs with an い-column stem. These are the common ones; there are more, so check the Group column in the vocabulary tables or `MNNverbs.csv` when a verb ends in an い-column sound and you are unsure:
+     見ます, 起きます, 借ります, 浴びます, 降ります (おります, get off; 降ります read ふります, rain, is Group 1), 着ます, います, できます, 足ります, 落ちます, 過ぎます, 信じます, 閉じます, 煮ます, 生きます, and verbs ending in ています (知っています, 住んでいます)
    - Group 1 verbs that look like Group 2 (the stem ends in い-column, but they are Group 1):
-     帰ります, 入ります, 走ります, 切ります, 知ります, 要ります, 参ります
+     帰ります, 入ります, 走ります, 切ります, 知ります, 要ります, 参ります, 居ります (おります, humble)
    - Rule of thumb: a stem ending in an え-column sound is always Group 2. A stem ending in an い-column sound is usually Group 1.
    - 話します, 出します, 貸します are Group 1 verbs. They end in し, but they are not noun + します. Verbs like 勉強します, コピーします, 電話します (noun + します) are Group 3.
    - The fourth column of `MNNverbs.csv` gives the group (I, II or III) of every verb in the book.
