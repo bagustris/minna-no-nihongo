@@ -7,7 +7,7 @@ order: 19
 
 ## Grammar
 
-1. **Use case:** Introduce the た-form (plain past), formed the same way as the て-form but with た／だ instead of て／で.
+1. **Use case:** Introduce the た-form (plain past), formed the same way as the て-form but with た／だ instead of て／で.  
    **Pattern:** V（た形）
    - How to make the た-form: use the て-form rule (see [Lesson 14](minna_no_nihongo_sho_1_14.md)), with て → た and で → だ.
 
@@ -26,21 +26,21 @@ order: 19
      - かきます → かいた
      - wrote
 
-2. **Use case:** State that the speaker has had a certain experience at some point in the past.
+2. **Use case:** State that the speaker has had a certain experience at some point in the past.  
    **Pattern:** V（た形）ことがあります
    - Example:
      - 日本へ行ったことがありますか。
      - にほんへいったことがありますか。
      - Have you ever been to Japan?
 
-3. **Use case:** List a few representative actions among several, not necessarily in chronological order.
+3. **Use case:** List a few representative actions among several, not necessarily in chronological order.  
    **Pattern:** V1（た形）り、V2（た形）り します
    - Example:
      - 週末は掃除したり、洗濯したりします。
      - しゅうまつはそうじしたり、せんたくしたりします。
      - On weekends, I do things like cleaning and doing laundry.
 
-4. **Use case:** Express a change of state from one condition to another.
+4. **Use case:** Express a change of state from one condition to another.  
    **Pattern:** Adj／N に なります
    - Example:
      - 寒くなりました。
@@ -50,7 +50,7 @@ order: 19
      - にじゅうごさいになります。
      - I am turning 25.
 
-5. **Use case:** Show agreement or sympathy with what the other person just said.
+5. **Use case:** Show agreement or sympathy with what the other person just said.  
    **Pattern:** そうですね
    - Example:
      - 寒くなりましたね。そうですね。

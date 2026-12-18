@@ -7,7 +7,7 @@ order: 11
 
 ## Grammar
 
-1. **Use case:** Count objects, people, or occurrences using the counter that matches the item type.
+1. **Use case:** Count objects, people, or occurrences using the counter that matches the item type.  
    **Pattern:** N を 数字＋助数詞 V
    - Example:
      - りんごを四つ買いました。
@@ -17,7 +17,7 @@ order: 11
      - きってをさんまいください。
      - Please give me three stamps.
 
-2. **Use case:** Ask about quantity, either generically or with a specific counter.
+2. **Use case:** Ask about quantity, either generically or with a specific counter.  
    **Pattern:** いくつ／何＋助数詞
    - Example:
      - りんごをいくつ買いましたか。
@@ -27,21 +27,21 @@ order: 11
      - このかいしゃにがいこくじんがなんにんいますか。
      - How many foreigners are there in this company?
 
-3. **Use case:** Express an approximate amount.
+3. **Use case:** Express an approximate amount.  
    **Pattern:** 数字＋助数詞＋ぐらい
    - Example:
      - 教室に学生が三十人ぐらいいます。
      - きょうしつにがくせいがさんじゅうにんぐらいいます。
      - There are about thirty students in the classroom.
 
-4. **Use case:** State how many times something happens within a period.
+4. **Use case:** State how many times something happens within a period.  
    **Pattern:** 期間に 数字＋回 V
    - Example:
      - 一か月に三回映画を見ます。
      - いっかげつにさんかいえいがをみます。
      - I watch a movie three times a month.
 
-5. **Use case:** Limit a statement to only the item mentioned, replacing を or が.
+5. **Use case:** Limit a statement to only the item mentioned, replacing を or が.  
    **Pattern:** N（数量）だけ
    - Example:
      - わたしは野菜だけ食べます。

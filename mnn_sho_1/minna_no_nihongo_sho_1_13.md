@@ -7,14 +7,14 @@ order: 13
 
 ## Grammar
 
-1. **Use case:** Say that the speaker wants to possess a thing.
+1. **Use case:** Say that the speaker wants to possess a thing.  
    **Pattern:** Nが 欲しいです
    - Example:
      - わたしは新しいパソコンが欲しいです。
      - わたしはあたらしいパソコンがほしいです。
      - I want a new computer.
 
-2. **Use case:** Say that the speaker wants to perform an action.
+2. **Use case:** Say that the speaker wants to perform an action.  
    **Pattern:** V(ます形の語幹)たいです
    - Example:
      - わたしは沖縄へ行きたいです。
@@ -24,14 +24,14 @@ order: 13
      - こんばんはなにもたべたくないです。
      - I don't want to eat anything tonight.
 
-3. **Use case:** Express going/coming/returning to a place in order to do something (purpose of movement).
+3. **Use case:** Express going/coming/returning to a place in order to do something (purpose of movement).  
    **Pattern:** N(場所)へ V(ます形の語幹)に 行きます／来ます／帰ります
    - Example:
      - 日本へ日本語を勉強しに行きたいです。
      - にほんへにほんごをべんきょうしにいきたいです。
      - I want to go to Japan to study Japanese.
 
-4. **Use case:** Refer to an unspecified place or thing; the particles へ／を can be dropped.
+4. **Use case:** Refer to an unspecified place or thing; the particles へ／を can be dropped.  
    **Pattern:** どこか（へ）／何か（を）
    - Example:
      - 冬休みはどこか行きましたか。

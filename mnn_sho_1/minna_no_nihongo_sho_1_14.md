@@ -61,7 +61,7 @@ order: 14
      - ちずをかきましょうか。
      - Shall I draw a map (for you)?
 
-5. **Use case:** Use が as a soft connector (not "but") before a question or request, to soften the tone.
+5. **Use case:** Use が as a soft connector (not "but") before a question or request, to soften the tone.  
    **Pattern:** すみませんが／失礼しますが、～
    - Example:
      - すみませんが、お名前は。

@@ -31,7 +31,7 @@ order: 32
      - ごごもゆきがふる**かもしれません**。
      - *It might* snow in the afternoon too.
 
-4. **Use case:** Modify degree of certainty with adverbs: きっと (high certainty), たぶん (fairly confident, often with でしょう), もしかしたら (low certainty, with かもしれません).
+4. **Use case:** Modify degree of certainty with adverbs: きっと (high certainty), たぶん (fairly confident, often with でしょう), もしかしたら (low certainty, with かもしれません).  
    **Pattern:** きっと／たぶん／もしかしたら＋でしょう／かもしれません
    - Example:
      - *たぶん*晴れるでしょう。

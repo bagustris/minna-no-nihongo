@@ -7,7 +7,7 @@ order: 20
 
 ## Grammar
 
-1. **Use case:** Introduce the plain/casual style used with family and close friends, contrasted with the polite ます／です style used in all other contexts.
+1. **Use case:** Introduce the plain/casual style used with family and close friends, contrasted with the polite ます／です style used in all other contexts.  
    **Pattern:** V（辞書形／ない形／た形）、Adj（辞書形）、N＋だ
    - Example:
      - 書きます → 書く／書かない／書いた
@@ -18,7 +18,7 @@ order: 20
      - expensive (plain form)
    - Rules for each verb form, by group: dictionary form ([Lesson 17](minna_no_nihongo_sho_1_17.md)), ない-form ([Lesson 18](minna_no_nihongo_sho_1_18.md)), た-form ([Lesson 19](minna_no_nihongo_sho_1_19.md)).
 
-2. **Use case:** Omit particles such as を、へ、は、が in casual spoken conversation when the meaning is clear from context.
+2. **Use case:** Omit particles such as を、へ、は、が in casual spoken conversation when the meaning is clear from context.  
    **Pattern:** N（助詞省略）V
    - Example:
      - ご飯食べる？
@@ -28,7 +28,7 @@ order: 20
      - このりんごおいしいね。
      - This apple is delicious, isn't it!
 
-3. **Use case:** Express contrast in casual conversation, equivalent to が in polite style.
+3. **Use case:** Express contrast in casual conversation, equivalent to が in polite style.  
    **Pattern:** 普通形＋けど、〜
    - Example:
      - ちょっと辛いけど、おいしい。
