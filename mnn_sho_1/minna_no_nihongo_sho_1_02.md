@@ -99,7 +99,7 @@ B: I see.
 | テレホンカード | テレホンカード | telephone card |
 | 鉛筆 | えんぴつ | pencil |
 | ボールペン | ボールペン | ballpoint pen |
-| シャップペンシル | シャップペンシル | mechanical pencil |
+| シャープペンシル | シャープペンシル | mechanical pencil |
 | かぎ | かぎ | key |
 | 時計 | とけい | watch, clock |
 | 傘 | かさ | umbrella |
@@ -127,6 +127,6 @@ B: I see.
 | どうぞ | どうぞ | Please, Here you are (when offering someone something) |
 | どうも | どうも | Well, thanks |
 | ありがとう | ありがとう | Thank you |
-| どうもありがとうございます | どうもありがとございます | Thank you very much |
+| どうもありがとうございます | どうもありがとうございます | Thank you very much |
 | これからお世話になります | これからおせわになります | I hope for your kind assistance hereafter |
 | こちらこそよろしく | こちらこそよろしく | I am pleased to meet you |

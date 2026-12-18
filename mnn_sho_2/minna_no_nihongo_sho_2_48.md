@@ -6,13 +6,14 @@
 
 ### 1. Causative Form (使役形)　・　Causative Verb（使役動詞・しえきどうし)
 - **Meaning:** Make/let someone do ~
-- **Formation:**　　
-  - **Group I:** Change the last vowel う to あ + せる  
-    書く → 書かせる, 読む → 読ませる, 行く → 行かせる
-  - **Group II:** Drop る and add させる  
-    食べる → 食べさせる, 見る → 見させる
-  - **Group III (Irregular):**  
-    する → させる, 来る → 来させる（こさせる）
+- **Formation** (groups: see [Lesson 14](../mnn_sho_1/minna_no_nihongo_sho_1_14.md)):
+
+  | Group | Rule | Examples |
+  |---|---|---|
+  | 1 | change the last う-column sound of the dictionary form to the あ-column sound of the same row, add せる (う → わ + せる) | 書く → 書かせる, 読む → 読ませる, 行く → 行かせる, 言う → 言わせる |
+  | 2 | drop る, add させる | 食べる → 食べさせる, 見る → 見させる |
+  | 3 | irregular | する → させる, 来る → 来させる（こさせる） |
+
 
 ### 2. N（person）を V（causative form）
 - **Meaning:** Make/let someone do ~ (intransitive verbs)
@@ -52,38 +53,38 @@
 
 ## Vocabulary
 
-| Kanji/Kana | Reading | Meaning |
-|------------|---------|----------|
-| 下ろします | おろします | lower |
-| 降ろします | おろします | put down |
-| 届ける | とどけます | deliver, report |
-| 世話をします | せわをします | take care of ~ |
-| 嫌 | いや | unwilling, reluctant |
-| 厳しい | きびしい | strict, hard |
-| 塾 | じゅく | cram school |
-| スケジュール | スケジュール | schedule |
-| 生徒 | せいと | pupil |
-| 者 | もの | person (referring to one's relatives or subordinates) |
-| 入管 | にゅうかん | Immigration Bureau |
-| 再入国ビザ | さいにゅうこくビザ | re-entry visa |
-| 自由に | じゆうに | freely |
-| ～間 | ～かん | for ~ (referring to duration) |
-| いいことですね | いいことですね | That's good |
-| お忙しいですか | おいそがしいですか | Are you busy? (used when talking to someone senior or older) |
-| 久しぶり | ひさしぶり | after a long time |
-| 営業 | えいぎょう | business sales |
-| それまでに | それまでに | by that time |
-| かまいません | かまいません | It's all right, It doesn't matter |
-| 楽しみます | たのしみます | enjoy oneself |
-| 元々 | もともと | originally |
-| ～世紀 | ～せいき | ~ th century |
-| 代わりをします | かわりをします | be a substitute, be a replacement |
-| スピード | スピード | speed |
-| 競走します | きょうそうします | race |
-| サーカス | サーカス | circus |
-| 芸 | げい | performance, trick |
-| 美しい | うつくしい | beautiful |
-| 姿 | すがた | figure, appearance |
-| 心 | こころ | heart, mind |
-| とらえます | とらえます | catch |
-| ～によって | ～によって | for ~ |
+| Kanji/Kana | Reading | Meaning | Group |
+|------------|---------|----------|-------|
+| 下ろします | おろします | lower | I |
+| 降ろします | おろします | put down | I |
+| 届ける | とどけます | deliver, report | II |
+| 世話をします | せわをします | take care of ~ | III |
+| 嫌 | いや | unwilling, reluctant |  |
+| 厳しい | きびしい | strict, hard |  |
+| 塾 | じゅく | cram school |  |
+| スケジュール | スケジュール | schedule |  |
+| 生徒 | せいと | pupil |  |
+| 者 | もの | person (referring to one's relatives or subordinates) |  |
+| 入管 | にゅうかん | Immigration Bureau |  |
+| 再入国ビザ | さいにゅうこくビザ | re-entry visa |  |
+| 自由に | じゆうに | freely |  |
+| ～間 | ～かん | for ~ (referring to duration) |  |
+| いいことですね | いいことですね | That's good |  |
+| お忙しいですか | おいそがしいですか | Are you busy? (used when talking to someone senior or older) |  |
+| 久しぶり | ひさしぶり | after a long time |  |
+| 営業 | えいぎょう | business sales |  |
+| それまでに | それまでに | by that time |  |
+| かまいません | かまいません | It's all right, It doesn't matter |  |
+| 楽しみます | たのしみます | enjoy oneself | I |
+| 元々 | もともと | originally |  |
+| ～世紀 | ～せいき | ~ th century |  |
+| 代わりをします | かわりをします | be a substitute, be a replacement | III |
+| スピード | スピード | speed |  |
+| 競走します | きょうそうします | race | III |
+| サーカス | サーカス | circus |  |
+| 芸 | げい | performance, trick |  |
+| 美しい | うつくしい | beautiful |  |
+| 姿 | すがた | figure, appearance |  |
+| 心 | こころ | heart, mind |  |
+| とらえます | とらえます | catch | II |
+| ～によって | ～によって | for ~ |  |

@@ -67,7 +67,7 @@ order: 7
 | 送ります | おくります | send |
 | あげます | あげます | give |
 | もらいます | もらいます | receive |
-| 貨します | かします | lend |
+| 貸します | かします | lend |
 | 借ります | かります | borrow |
 | 教えます | おしえます | teach |
 | 習います | ならいます | learn |
@@ -84,7 +84,7 @@ order: 7
 | パンチ | パンチ | punch |
 | ホッチキス | ホッチキス | stapler |
 | セロテープ | セロテープ | Scotch tape, clear adhesive tape |
-| 消しゴマ | けしゴマ | eraser |
+| 消しゴム | けしゴム | eraser |
 | 紙 | かみ | paper |
 | 花 | はな | flower, blossom |
 | シャツ | シャツ | shirt |
@@ -111,4 +111,4 @@ order: 7
 | 旅行をします | りょこうをします | make a trip |
 | お土産 | おみやげ | souvenir, present |
 | ヨーロッパ | ヨーロッパ | Europe |
-| スペイン | スパイン | Spain |
+| スペイン | スペイン | Spain |

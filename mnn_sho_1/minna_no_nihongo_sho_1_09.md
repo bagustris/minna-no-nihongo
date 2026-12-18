@@ -116,7 +116,7 @@ order: 9
 | すみません | すみません | I am sorry |
 | もしもし | もしもし | hello (used on phone) |
 | ああ | ああ | oh |
-| いっしょうにいかがですか | いっしょうにいかがですか | Won't you join me (us)? |
+| いっしょにいかがですか | いっしょにいかがですか | Won't you join me (us)? |
 | ～はちょっと | ～はちょっと | ~ is a bit difficult (a euphemism used when declining an invitation) |
 | だめですか | だめですか | So you cannot (come)? |
-| また今度お願いします | またこんどおねがいします | Please ask me again some other time (used when refusing an invitation indirectly, considering someone's feelings |
+| また今度お願いします | またこんどおねがいします | Please ask me again some other time (used when refusing an invitation indirectly, considering someone's feelings) |

@@ -60,52 +60,52 @@
 
 ## Vocabulary
 
-| Kanji/Kana | Reading | Meaning |
-|------------|---------|----------|
-| 集まります | あつまります | gather |
-| 人が集まります | ひとがあつまります | people gather |
-| 別れます | わかれます | part, separate |
-| 人が別れます | ひとがわかれます | people part, separate |
-| 長生きします | ながいきします | live long |
-| 音がします | おとがします | a sound is heard |
-| 声がします | こえがします | a voice is heard |
-| 味がします | あじがします | (something) tastes |
-| においがします | においがします | (something) smells |
-| さします | さします | put up |
-| 傘をさします | かさをさします | put up an umbrella |
-| ひどい | ひどい | terrible, severe |
-| 怖い | こわい | frightening, horrible |
-| 天気予報 | てんきよほう | weather forecast |
-| 発表 | はっぴょう | announcement, presentation |
-| 実験 | じっけん | experiment |
-| 人口 | じんこう | population |
-| におい | におい | smell |
-| 科学 | かがく | science |
-| 医学 | いがく | medicine, medical science |
-| 文学 | ぶんがく | literature |
-| パトカー | パトカー | patrol car |
-| 救急車 | きゅうきゅうしゃ | ambulance |
-| 賛成 | さんせい | approval, agreement |
-| 反対 | はんたい | objection, opposition |
-| 男性 | だんせい | male. man |
-| 女性 | じょせい | female, woman |
-| どうも | どうも | it appears that (used when making a tentative judgement) |
-| ～によると | ～によると | according to ~ (indicates the source of information) |
-| バリ | バリ | Bali in Indonesia |
-| イラン | イラン | Iran |
-| カリフォルニア | カリフォルニア | California |
-| グアム | グアム | Guam |
-| 恋人 | こいびと | sweetheart, boyfriend, girlfriend |
-| 婚約します | こんやくします | get engaged |
-| 相手 | あいて | the other person |
-| 知り合います | しりあいます | get acquainted |
-| 平均寿命 | へいきんじゅみょう | average life span |
-| 比べます | くらべます | compare |
-| 男性と比べます | だんせいとくらべます | compare (with man) |
-| 博士 | はかせ | doctor |
-| 脳 | のう | brain |
-| ホルモン | ホルモン | hormone |
-| 化粧品 | けしょうひん | cosmetics |
-| 調べ | しらべ | survey, research |
-| 化粧 | けしょう | makeup |
-| 化粧をします | けしょうをします | put on makeup |
+| Kanji/Kana | Reading | Meaning | Group |
+|------------|---------|----------|-------|
+| 集まります | あつまります | gather | I |
+| 人が集まります | ひとがあつまります | people gather | I |
+| 別れます | わかれます | part, separate | II |
+| 人が別れます | ひとがわかれます | people part, separate | II |
+| 長生きします | ながいきします | live long | III |
+| 音がします | おとがします | a sound is heard | III |
+| 声がします | こえがします | a voice is heard | III |
+| 味がします | あじがします | (something) tastes | III |
+| においがします | においがします | (something) smells | III |
+| さします | さします | put up | I |
+| 傘をさします | かさをさします | put up an umbrella | I |
+| ひどい | ひどい | terrible, severe |  |
+| 怖い | こわい | frightening, horrible |  |
+| 天気予報 | てんきよほう | weather forecast |  |
+| 発表 | はっぴょう | announcement, presentation |  |
+| 実験 | じっけん | experiment |  |
+| 人口 | じんこう | population |  |
+| におい | におい | smell |  |
+| 科学 | かがく | science |  |
+| 医学 | いがく | medicine, medical science |  |
+| 文学 | ぶんがく | literature |  |
+| パトカー | パトカー | patrol car |  |
+| 救急車 | きゅうきゅうしゃ | ambulance |  |
+| 賛成 | さんせい | approval, agreement |  |
+| 反対 | はんたい | objection, opposition |  |
+| 男性 | だんせい | male, man |  |
+| 女性 | じょせい | female, woman |  |
+| どうも | どうも | it appears that (used when making a tentative judgement) |  |
+| ～によると | ～によると | according to ~ (indicates the source of information) |  |
+| バリ | バリ | Bali in Indonesia |  |
+| イラン | イラン | Iran |  |
+| カリフォルニア | カリフォルニア | California |  |
+| グアム | グアム | Guam |  |
+| 恋人 | こいびと | sweetheart, boyfriend, girlfriend |  |
+| 婚約します | こんやくします | get engaged | III |
+| 相手 | あいて | the other person |  |
+| 知り合います | しりあいます | get acquainted | I |
+| 平均寿命 | へいきんじゅみょう | average life span |  |
+| 比べます | くらべます | compare | II |
+| 男性と比べます | だんせいとくらべます | compare (with man) | II |
+| 博士 | はかせ | doctor |  |
+| 脳 | のう | brain |  |
+| ホルモン | ホルモン | hormone |  |
+| 化粧品 | けしょうひん | cosmetics |  |
+| 調べ | しらべ | survey, research |  |
+| 化粧 | けしょう | makeup |  |
+| 化粧をします | けしょうをします | put on makeup | III |

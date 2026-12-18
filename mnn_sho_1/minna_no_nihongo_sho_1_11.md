@@ -84,7 +84,7 @@ order: 11
 | 速達 | そくたつ | special delivery |
 | 書留 | かきとめ | registered mail |
 | 航空便 | こうくうびん | airmail |
-| エヤメール | エヤメール | airmail |
+| エアメール | エアメール | airmail |
 | 船便 | ふなびん | sea mail |
 | 両親 | りょうしん | parents |
 | 兄弟 | きょうだい | brothers and sisters |
@@ -106,7 +106,7 @@ order: 11
 | 全部で | ぜんぶで | in total |
 | みんな | みんな | all, everything |
 | ～だけ | ～だけ | only ~ |
-| いらしゃいませ | いらしゃいませ | Welcome, May I help you? (a greeting to a customer or a guest entering a shop, etc.) |
+| いらっしゃいませ | いらっしゃいませ | Welcome, May I help you? (a greeting to a customer or a guest entering a shop, etc.) |
 | いい天気ですね | いいてんきですね | Nice weather, isn't it? |
 | お出かけですか | おでかけですか | Are you going out? |
 | ちょっと～まで | ちょっと～まで | I'm just going to ~ |

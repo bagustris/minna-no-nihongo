@@ -9,6 +9,14 @@ order: 17
 
 1. **Use case:** Introduce the dictionary (plain, non-past) form of the verb, the base form used in many later grammar patterns (Group 1: ます→u-column; Group 2: ます→る; Group 3: irregular).
    **Pattern:** V（辞書形）
+   - How to make the dictionary form (groups: see [Lesson 14](minna_no_nihongo_sho_1_14.md)):
+
+     | Group | Rule | Examples |
+     |---|---|---|
+     | 1 | change the last い-column sound of the ます-stem to the う-column sound of the same row | かきます → かく, のみます → のむ, かいます → かう, まちます → まつ, かえります → かえる, あそびます → あそぶ, およぎます → およぐ, しにます → しぬ, はなします → はなす |
+     | 2 | drop ます, add る | たべます → たべる, みます → みる, おきます → おきる |
+     | 3 | irregular | します → する, きます → くる, べんきょうします → べんきょうする |
+
    - Example:
      - 書きます → 書く
      - かきます → かく
@@ -51,42 +59,42 @@ order: 17
 
 ## Vocabulary
 
-| Kanji/Kana | Reading | Meaning |
-|------------|---------|----------|
-| 覚えます | おぼえます | memorize |
-| 忘れます | わすれます | forget |
-| なくします | なくします | lose |
-| 出します | だします | hand in |
-| レポートを出します | レポートをだします | hand in a report |
-| 払います | はらいます | pay |
-| 返します | かえします | give back, return |
-| 出かけます | でかけます | go out |
-| 脱ぎます | ぬぎます | take off (clothes, shoes, etc.) |
-| 持って行きます | もっていきます | take (something) |
-| 持って来ます | もってきます | bring (something) |
-| 心配します | しんぱいします | worry |
-| 残業します | ざんぎょうします | work overtime |
-| 出張します | しゅっちょうします | go on a business trip |
-| 薬を飲みます | くすりをのみます | take medicine |
-| おふろに入ります | おふろにはいります | take a bath |
-| 大切 | たいせつ | important, precious |
-| 大丈夫 | だいじょうぶ | all right |
-| 危ない | あぶない | dangerous |
-| 問題 | もんだい | question, problem, trouble |
-| 答え | こたえ | answer |
-| 禁煙 | きんえん | no smoking |
-| 健康保険証 | けんこうほけんしょう | health insurance card |
-| かぜ | かぜ | cold |
-| 熱 | ねつ | fever |
-| 病気 | びょうき | illness, disease |
-| 薬 | くすり | medicine |
-| おふろ | おふろ | bath |
-| 上着 | うわぎ | jacket, outerwear |
-| 下着 | したぎ | underwear |
-| 先生 | せんせい | doctor (used when addressing a medical doctor) |
-| ～までに | ～までに | before ~, by ~ (indicating time limit) |
-| ですから | ですから | therefore, so |
-| どうしましたか | どうしましたか | What's the matter? |
-| ～が痛いです | ～がいたいです | have a pain in my ~ |
-| のど | のど | throat |
-| お大事に | おだいじに | Take care of yourself (said to people who are ill) |
+| Kanji/Kana | Reading | Meaning | Group |
+|------------|---------|----------|-------|
+| 覚えます | おぼえます | memorize | II |
+| 忘れます | わすれます | forget | II |
+| なくします | なくします | lose | I |
+| 出します | だします | hand in | I |
+| レポートを出します | レポートをだします | hand in a report | I |
+| 払います | はらいます | pay | I |
+| 返します | かえします | give back, return | I |
+| 出かけます | でかけます | go out | II |
+| 脱ぎます | ぬぎます | take off (clothes, shoes, etc.) | I |
+| 持って行きます | もっていきます | take (something) | I |
+| 持って来ます | もってきます | bring (something) | III |
+| 心配します | しんぱいします | worry | III |
+| 残業します | ざんぎょうします | work overtime | III |
+| 出張します | しゅっちょうします | go on a business trip | III |
+| 薬を飲みます | くすりをのみます | take medicine | I |
+| おふろに入ります | おふろにはいります | take a bath | I |
+| 大切 | たいせつ | important, precious |  |
+| 大丈夫 | だいじょうぶ | all right |  |
+| 危ない | あぶない | dangerous |  |
+| 問題 | もんだい | question, problem, trouble |  |
+| 答え | こたえ | answer |  |
+| 禁煙 | きんえん | no smoking |  |
+| 健康保険証 | けんこうほけんしょう | health insurance card |  |
+| かぜ | かぜ | cold |  |
+| 熱 | ねつ | fever |  |
+| 病気 | びょうき | illness, disease |  |
+| 薬 | くすり | medicine |  |
+| おふろ | おふろ | bath |  |
+| 上着 | うわぎ | jacket, outerwear |  |
+| 下着 | したぎ | underwear |  |
+| 先生 | せんせい | doctor (used when addressing a medical doctor) |  |
+| ～までに | ～までに | before ~, by ~ (indicating time limit) |  |
+| ですから | ですから | therefore, so |  |
+| どうしましたか | どうしましたか | What's the matter? |  |
+| ～が痛いです | ～がいたいです | have a pain in my ~ |  |
+| のど | のど | throat |  |
+| お大事に | おだいじに | Take care of yourself (said to people who are ill) |  |

@@ -81,7 +81,7 @@ Mr. Tanaka is a teacher.
 | どうぞよろしく（お願いします） | どうぞよろしく（おねがいします） | Pleased to meet you |
 | こちらは～さんです | こちらは～さんです | This is Mr. (Ms.) ~ |
 | ～から来ました | ～からきました | I came (come) from ~ |
-| アメキカ | アメリカ | U.S.A. |
+| アメリカ | アメリカ | U.S.A. |
 | イギリス | イギリス | U.K. |
 | インド | インド | India |
 | インドネシア | インドネシア | Indonesia |

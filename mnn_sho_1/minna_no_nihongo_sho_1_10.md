@@ -76,7 +76,7 @@ order: 10
 | Kanji/Kana | Reading | Meaning |
 |------------|---------|----------|
 | います | います | exist, be (referring to animate things) |
-| ありま | ありま | exist, be (referring to inanimate things) |
+| あります | あります | exist, be (referring to inanimate things) |
 | いろいろ | いろいろ | various |
 | 男の人 | おとこのひと | man |
 | 女の人 | おんなのひと | woman |
