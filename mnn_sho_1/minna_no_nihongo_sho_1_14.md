@@ -88,7 +88,21 @@ order: 14
 9. 来ます
 10. 行きます
 
-Answers: 1. Group 1, 急いで 2. Group 2, 閉めて 3. Group 1, 呼んで 4. Group 1, 持って 5. Group 1, 話して 6. Group 3, コピーして 7. Group 2, 見せて 8. Group 1, 手伝って 9. Group 3, 来て 10. Group 1, 行って
+<details markdown="1">
+<summary>Show answers</summary>
+
+1. 急ぎます: Group 1, 急いで
+2. 閉めます: Group 2, 閉めて
+3. 呼びます: Group 1, 呼んで
+4. 持ちます: Group 1, 持って
+5. 話します: Group 1, 話して
+6. コピーします: Group 3, コピーして
+7. 見せます: Group 2, 見せて
+8. 手伝います: Group 1, 手伝って
+9. 来ます: Group 3, 来て
+10. 行きます: Group 1, 行って
+
+</details>
 
 ## Vocabulary
 
