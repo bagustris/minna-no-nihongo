@@ -54,7 +54,7 @@ order: 14
      - ちょっとまってください。
      - Please wait a moment.
 
-4. **Use case:** Offer to do something for someone.
+4. **Use case:** Offer to do something for someone.  
    **Pattern:** V（ます形の語幹）ましょうか
    - Example:
      - 地図を書きましょうか。
