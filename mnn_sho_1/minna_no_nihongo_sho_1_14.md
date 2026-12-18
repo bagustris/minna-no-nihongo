@@ -7,7 +7,7 @@ order: 14
 
 ## Grammar
 
-1. **Use case:** Sort Japanese verbs into three groups. The group decides how a verb changes into the て-form (and into the dictionary form, ない-form and other forms in later lessons). From here on, every conjugation rule in this book is given per group.
+1. **Use case:** Sort Japanese verbs into three groups. The group decides how a verb changes into the て-form (and into the dictionary form, ない-form and other forms in later lessons). From here on, every conjugation rule in this book is given per group.  
    **Pattern:** Look at the sound just before ます (the ます-stem).
    - How to tell the groups apart:
 
@@ -25,7 +25,7 @@ order: 14
    - 話します, 出します, 貸します are Group 1 verbs. They end in し, but they are not noun + します. Verbs like 勉強します, コピーします, 電話します (noun + します) are Group 3.
    - The fourth column of `MNNverbs.csv` gives the group (I, II or III) of every verb in the book.
 
-2. **Use case:** Introduce the て-form, the connective form of the verb used for requests, sequencing, and other patterns.
+2. **Use case:** Introduce the て-form, the connective form of the verb used for requests, sequencing, and other patterns.    
    **Pattern:** V（て形）
    - How to make the て-form:
 
@@ -47,7 +47,7 @@ order: 14
      - write → (please) write
    - Memory aid for Group 1: い・ち・り → って, み・び・に → んで, き → いて, ぎ → いで, し → して.
 
-3. **Use case:** Politely ask someone to do something.
+3. **Use case:** Politely ask someone to do something.  
    **Pattern:** V（て形）ください
    - Example:
      - ちょっと待ってください。
@@ -68,7 +68,7 @@ order: 14
      - すみませんが、おなまえは。
      - Excuse me, but may I have your name?
 
-6. **Use case:** Describe a natural phenomenon such as weather, where が marks the subject.
+6. **Use case:** Describe a natural phenomenon such as weather, where が marks the subject.  
    **Pattern:** Nが V
    - Example:
      - 雨が降ります。
